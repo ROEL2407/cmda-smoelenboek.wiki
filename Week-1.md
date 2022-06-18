@@ -18,7 +18,7 @@ Hierna zijn we begonnen met werken aan het smoelenboek. Ik ben begonnnen met het
 
 De volgende dag ben ik begonnen met het alvast opzetten van een fetch functie. Deze hadden we binnenkort nodig ominformatie uit het CMS te halen. Echter kregen we hier nog informatie over dus daarom dat ik die nog niet kon linken. Ook ben ik nog bezig geweest met de styling zoals een header maken.
 
-Marloes had in deze tijd fake data gemaakt voor docenten. Hiermee ben ik de volgende dag bezig geweest met een opzet voor een detail pagina.
+Marloes had in deze tijd fake data gemaakt voor docenten. Hiermee ben ik de volgende dag bezig geweest met een opzet voor een detail pagina. S'middags hebben we uitleg gekregen over het headless CMS Prismic. Marloes en ik zijn hierna gaan overleggen welke data we nodig hadden voor een docent om in te vullen en hebben dit toen in het CMS gezet.
 
 Aangezien Hemelvaart in deze week viel, ik vrij had van school en hierdoor deze dagen vol gepland had met andere dingen heb ik niks toegevoegd aan het prototype.
 
