@@ -23,9 +23,14 @@ Donderdag voelde ik mij nog steeds wat minder. Echter vond ik het erg belangrijk
 Op basis van deze informatie ben ik begonnen met de pop-up. Dit zodat we de opdrachtgever een keuze kunnen geven in wat zij het fijnst willen. Hierdoor kwam de create pagina op een lager pitje te staan aangezien dit handiger was om bij de volgende meeting te kunnen laten zien.
 
 Aan het einde van week 2 zag de app er als volgt uit:
-![week2 1](https://user-images.githubusercontent.com/29593289/174480074-28bf893a-de54-41ba-9c6f-bfa2692d9569.png)
-![week2 2](https://user-images.githubusercontent.com/29593289/174480075-294d58a8-df5e-4304-bf85-c3b598d58968.png)
-![week2 3](https://user-images.githubusercontent.com/29593289/174480077-29929a33-b80d-42ff-9bb0-bcc932050592.png)
-![week2 4](https://user-images.githubusercontent.com/29593289/174480078-be5feeb2-87f2-4c0e-9bd7-4691b10865e1.png)
+**Overzichts pagina**
 ![week2](https://user-images.githubusercontent.com/29593289/174480079-3619e7c1-f217-4306-b6da-2a72bcc0b0ae.png)
 
+**Detail pagina**
+![week2 4](https://user-images.githubusercontent.com/29593289/174480078-be5feeb2-87f2-4c0e-9bd7-4691b10865e1.png)
+
+**Gefilterde data**
+![week2 1](https://user-images.githubusercontent.com/29593289/174480074-28bf893a-de54-41ba-9c6f-bfa2692d9569.png)
+
+**Gezochte data**
+![week2 2](https://user-images.githubusercontent.com/29593289/174480075-294d58a8-df5e-4304-bf85-c3b598d58968.png)
