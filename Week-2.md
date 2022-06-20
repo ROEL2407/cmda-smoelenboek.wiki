@@ -20,6 +20,8 @@ Donderdag voelde ik mij nog steeds wat minder. Echter vond ik het erg belangrijk
 * De detail pagina als popup of gerelateerde docenten ernaast.
 * CSV kunnen inladen geen must wel handig (bijvoorbeeld voor de dagen van docenten inladen)
 
+
+## Een start maken aan de pop-up
 Op basis van deze informatie ben ik begonnen met de pop-up. Dit zodat we de opdrachtgever een keuze kunnen geven in wat zij het fijnst willen. Hierdoor kwam de create pagina op een lager pitje te staan aangezien dit handiger was om bij de volgende meeting te kunnen laten zien.
 
 Aan het einde van week 2 zag de app er als volgt uit:
