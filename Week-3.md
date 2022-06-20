@@ -45,3 +45,29 @@ In het design review gesprek kreeg ik een tip van Vasilis. Vasilis is een docent
 
 ## Feedback gesprek met de opdrachtgever
 Tijdens het feedback gesprek met de opdrachtgever heb ik gevraagd naar het probleem met het CMS. Aangezien dit een prototype is en wij ons wilde focussen op andere functionaliteiten verfijnen begreep de opdrachtgever dit en hebben we in overleg de keuze gemaakt om bij Prismic te blijven.
+
+Verdere feedback van de opdrachtgever ging als volgt:
+* catalogus pagina maken als tegenpool van de overview pagina, hier zullen de docenten waar de voornaam begint bij a in vakje a komen, b bij b enzovoort.
+* De overview pagina moet anders veranderd worden naar een lijst waar de naam van de docent niet onder de foto staat maar bijvoorbeeld op achterkant en omdraait
+* De specialisatie filter heeft andere specialisaties nodig
+* De pop-up en de detail pagina moeten gecombineerd worden. De pop-up geeft minder info en detail pagina alle info
+* Misschien kan de rooster website gebruikt als dataset voor info over het rooster van de docenten
+
+Dit is hoe het prototype eruit zag na week 3:
+
+**Home**
+![week3](https://user-images.githubusercontent.com/29593289/174634479-bd643f34-d8a4-4b6d-9729-eaddd7597aa2.png)
+
+**Pop-up**
+![week3 1](https://user-images.githubusercontent.com/29593289/174634469-9fb98db2-58bd-49ef-b2b9-b5de9e8d8437.png)
+
+**Detail**
+![week3 3](https://user-images.githubusercontent.com/29593289/174634477-74ca3107-1ca9-49f5-b383-223813ea273e.png)
+
+**Zoeken**
+![week3 2](https://user-images.githubusercontent.com/29593289/174634476-f37ac2d5-b97b-4236-84be-4cb4e5120170.png)
+
+**Filteren**
+![week3 4](https://user-images.githubusercontent.com/29593289/174634478-85955756-4e6a-4afa-8371-f8d22b5b3a35.png)
+
+
