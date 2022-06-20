@@ -1,16 +1,41 @@
-Maandag heb ik sochtends de laatste lootjes gelegd aan de pop-up. Deze was al zo goed als af dus had ik tijd om te kijken of ik de create pagina kon koppelen met Prismic via de API ervan. Hier kwam ik er achter dat er een probleem hierbij is. Er kan niet, zonder daar toestemming van Prismic zelf te vragen, naar de API gepost worden. Samen met Marloes heb ik de keuze gemaakt om dit voor te leggen aan de opdrachtgever. Er kan namelijk via het CMS wel docenten toegevoegd worden dus het is niet onmogelijk om te doen. Ook was er nog de optie om te switchen naar een ander Headless CMS. Hiervoor heb ik, op aanraden van mijn docent Justus tijdens een code review, gekeken naar SupaBase. SupaBase heeft meer functionaliteiten en is overall een beter Headless CMS naar mijn mening. Als ik deze tegenslag geweten had in het begin, had ik gelijk geopperd om te switchen van CMS.
+## Pop-up
 
-maandag: werken, verschillende detail pagina's gemaakt (pop-up mijn en pagina marloes)
+Maandag heb ik s'ochtends de laatste lootjes gelegd aan de pop-up. Hier heb ik de volgende JavaScript code toen voor geschreven:
+```js
+const links = document.querySelectorAll(".teacherLink");
+const closes = document.querySelectorAll(".close");
+const pop_ups = document.querySelectorAll(".pop-up");
 
-dinsdag: meeting met sanne (coach)
-Feedback:
+// als er een docent aangeklikt wordt, laat dan de pop-up van de desbetreffende docent zien
+links.forEach(link => {
+    link.addEventListener("click", function(event) {
+        event.preventDefault();
+        this.nextElementSibling.classList.remove("hidden");  
+    })
+})
 
-geen vakken maar specialisaties in info
-header weg
-goed kijken naar content grootte (vult een docent heel weinig in of heel veel)
-keyboard voor zoeken
-Login heeft prio
+// Als er op de sluit knop gedrukt wordt, sluit dan de bijbehorende pop-up
+closes.forEach(close => {
+    close.addEventListener("click", function(event) {
+        event.preventDefault();
+        pop_ups.forEach(pop_up => {
+                pop_up.classList.add("hidden");
+        })
+    })
+})
+```
+## De create pagina
+Na de pop-up afgemaakt te hebben, ben ik gaan kijken of ik de create pagina kon koppelen met Prismic via de API ervan. Hier kwam ik er achter dat er een probleem hierbij is. Er kan niet, zonder daar toestemming van Prismic zelf te vragen, naar de API gepost worden. Samen met Marloes heb ik de keuze gemaakt om dit voor te leggen aan de opdrachtgever. Er kan namelijk via het CMS wel docenten toegevoegd worden dus het is niet onmogelijk om te doen. Ook was er nog de optie om te switchen naar een ander Headless CMS. Hiervoor heb ik, op aanraden van mijn docent Justus tijdens een code review, gekeken naar SupaBase. SupaBase heeft meer functionaliteiten en is overall een beter Headless CMS naar mijn mening. Als ik deze tegenslag geweten had in het begin, had ik gelijk geopperd om te switchen van CMS.
 
-Begonnen aan toetsenbord voor zoekfunctie
+## Zoek toetsenbord
 
-Keuze maken om docenten via prismic data aan te passen of via intergration fields.
+Wij gaan ons prototype op een groot scherm afbeelden in de Medialounge in het TTH gebouw. Dit scherm is touch screen en er komt geen toetsenbord bij te liggen. Om deze reden heb ik de keuze gemaakt om een library te gaan zoeken die ons een toetsenbord kan geven. Tijdens het feedbackgesprek kwam dit ter sprake. Het andere groepje dat ook het smoelenboek maakt hadden deze al, ik heb gevraagd waar ze die vandaan hadden aangezien deze goed werkte.
+
+Het toetsenbord was door middel van de documentatie op de bijbehorende website eenvoudig in ons concept te verwerken.
+
+## Feedback gesprek met onze coach 
+De feedback die wij gekregen hebben tijdens dit gesprek waren:
+* Geen vakken maar specialisaties als informatie van een docent
+* De header moet weg
+* Kijk goed naar content grootte (vult een docent heel weinig in of heel veel en hoe los je dat op)
+* Login heeft prioriteit over het aanmaken van een docent
