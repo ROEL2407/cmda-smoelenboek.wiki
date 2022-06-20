@@ -1,0 +1,22 @@
+Aan het einde van week 4 zag het prototype er zo uit:
+
+**Home**
+![week4](https://user-images.githubusercontent.com/29593289/174638119-2e5cb0bc-dabf-4e69-bda3-33ed123dc645.png)
+
+**Catalogus**
+![week4 1](https://user-images.githubusercontent.com/29593289/174638123-8aea7630-2355-42d3-a521-0fcb7acef773.png)
+
+**Pop-up**
+![week4 5](https://user-images.githubusercontent.com/29593289/174638115-627660ed-1cbe-4d7e-94b1-361dc2cfacbb.png)
+
+**Detail**
+![week4 6](https://user-images.githubusercontent.com/29593289/174638117-eac650c3-8c0a-4c3d-a926-f55aab616035.png)
+
+**Zoeken**
+![week4 2](https://user-images.githubusercontent.com/29593289/174638126-398d754d-f6e2-483f-87f8-65406fcfb4c8.png)
+
+**Geen zoekresultaten**
+![week4 3](https://user-images.githubusercontent.com/29593289/174638128-cb5f3442-a955-4578-88e1-d848bf1a267f.png)
+
+**Filteren**
+![week4 4](https://user-images.githubusercontent.com/29593289/174638109-4214cb3c-c1a8-4677-9e4d-43e660a74218.png)
