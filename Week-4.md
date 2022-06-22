@@ -1,3 +1,11 @@
+Deze week begon met een gesprek met onze coach Sanne. Dit ging goed en hier kregen we ook validatie op onze keuzes. Hierna ben ik gaan kijken of het mogelijk was om een CSV bestand te importeren. Na een tijdje online zoeken hiernaar kwam ik erachter dat dit een premium functie is van Prismic en dit dus niet mogelijk was.
+
+## Pop-up
+Dinsdag ben ik bezig geweest met de pop-up goed op alle pagina's te krijgen. Nadat dit niet heel soepel ging heb hier donderdag tijdens de design review naar gevraagd hoe ik dit het beste kon doen, kreeg ik de feedback dat ik de pop-up eigenlijk moest redesignen in plaats van een paar kleine aanpassingen. Wanneer de pop-up opent, blokkeert deze de rest van de docenten. Op basis daarvan en het gesprek donderdag met de opdrachtgever heb ik deze aangepast zodat deze van de zijkant inglijdt en de docenten iets samendrukt.
+
+## Code en design reviews
+Deze week hadden we de laatste 
+
 Aan het einde van week 4 zag het prototype er zo uit:
 
 **Home**
