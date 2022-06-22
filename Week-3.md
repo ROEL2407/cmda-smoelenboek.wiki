@@ -43,6 +43,14 @@ De feedback die wij gekregen hebben tijdens dit gesprek waren:
 ## Een overview van alle docenten
 In het design review gesprek kreeg ik een tip van Vasilis. Vasilis is een docent en tevens de opdrachtgever dus het is handig dat we dit ook doen. De tip van Vasilis was dat hij graag alle docenten op 1 pagina zou willen zien. Hier ben ik toen aan begonnen.
 
+## Code en design reviews
+Deze week was ik weer beter en heb ik de reviews bij kunnen wonen. Dit waren de feedback punten hieruit:
+
+**Code**
+
+**Design**
+
+
 ## Feedback gesprek met de opdrachtgever
 Tijdens het feedback gesprek met de opdrachtgever heb ik gevraagd naar het probleem met het CMS. Aangezien dit een prototype is en wij ons wilde focussen op andere functionaliteiten verfijnen begreep de opdrachtgever dit en hebben we in overleg de keuze gemaakt om bij Prismic te blijven.
 
