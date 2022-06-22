@@ -40,16 +40,22 @@ De feedback die wij gekregen hebben tijdens dit gesprek waren:
 * Kijk goed naar content grootte (vult een docent heel weinig in of heel veel en hoe los je dat op)
 * Login heeft prioriteit over het aanmaken van een docent
 
-## Een overview van alle docenten
-In het design review gesprek kreeg ik een tip van Vasilis. Vasilis is een docent en tevens de opdrachtgever dus het is handig dat we dit ook doen. De tip van Vasilis was dat hij graag alle docenten op 1 pagina zou willen zien. Hier ben ik toen aan begonnen.
 
 ## Code en design reviews
 Deze week was ik weer beter en heb ik de reviews bij kunnen wonen. Dit waren de feedback punten hieruit:
 
 **Code**
+* Gebruik Supabase in plaats van Prismic, deze is beter in gebruik
+* Gebruik magic link authentication in superbase zodat een docent via zijn of haar mail 
+* Filter het overzicht op basis van ingevulde letters zodat je alleen docenten krijgt met deze lettercombinaties
 
 **Design**
+* Haal de header weg
+* 150 personen erin en miss zeggen waarom dat geen goed idee is
+* Maak een knop voor kleine mensen zodat het scherm naar beneden scrollt, zoals bij de Iphone gebeurt bijvoorbeeld
 
+## Een overview van alle docenten
+In het design review gesprek kreeg ik een tip van Vasilis. Vasilis is een docent en tevens de opdrachtgever dus het is handig dat we dit ook doen. De tip van Vasilis was dat hij graag alle docenten op 1 pagina zou willen zien. Hier ben ik toen aan begonnen.
 
 ## Feedback gesprek met de opdrachtgever
 Tijdens het feedback gesprek met de opdrachtgever heb ik gevraagd naar het probleem met het CMS. Aangezien dit een prototype is en wij ons wilde focussen op andere functionaliteiten verfijnen begreep de opdrachtgever dit en hebben we in overleg de keuze gemaakt om bij Prismic te blijven.
